@@ -1,6 +1,9 @@
 import streamlit as st, requests, pandas as pd
-import re, json
-import os
+import re, json, os
+
+st.set_page_config(page_title="Qaasid", layout="wide")
+st.title("Qaasid")
+st.caption("Emotion-Aware Customer Intelligence for Roman Urdu D2C reviews")
 
 API = os.getenv("QAASID_API")   # set ho to API use hogi, warna model seedha load hoga
 if not API:
